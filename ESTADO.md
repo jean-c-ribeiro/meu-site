@@ -1,7 +1,7 @@
 # Estado do projeto — Logica Code (site institucional)
 
 > Arquivo de passagem entre IAs e sessões. Leia antes de mexer no projeto e atualize ao terminar.
-> Última atualização: 23/12/2026 (10h50) — Claude
+> Última atualização: 23/12/2026 (11h30) — Claude
 
 ## O que é
 Site institucional da Logica Code (logicacode.com.br): sites, sistemas e automação residencial. Página estática com formulário de contato.
@@ -37,6 +37,7 @@ Tudo fora de `site/` (README, LICENSE, ESTADO.md, AGENTS.md, CNAME, .nojekyll) n
 5. O botão "Demo de automação" abre `automacao-social` (modelo de automação para redes sociais), não automação residencial.
 
 ## Histórico de mudanças
+- 23/12/2026 — Incidente 2: novo envio do mesmo zip (deployment `31abb5c4`) às ~11h24 repetiu o problema (404 na raiz). Rollback para `659b4795` feito às 11h29. O zip `logicacode-site.zip` NÃO deve ser usado para publicar.
 - 23/12/2026 — Arquivos do site movidos para a pasta `site/` (preparação para publicação automática pelo Cloudflare Pages).
 - 23/12/2026 — Incidente: o envio manual de um zip com a pasta `logicacode-site/` dentro publicou o site numa subpasta; logicacode.com.br ficou com 404 das 10h42 às 10h49. Resolvido com rollback para o deployment `659b4795` (versão anterior, título antigo).
 - 23/12/2026 — Título da página e do compartilhamento: "Logica Code | Criação de sites e sistemas". Descrição (meta description, Open Graph e dados estruturados): "A Logica Code desenvolve sites, lojas virtuais, sistemas de gestão sob medida e automação residencial." Corpo da página sem alteração.
