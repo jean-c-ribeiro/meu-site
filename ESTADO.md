@@ -1,7 +1,7 @@
 # Estado do projeto — Logica Code (site institucional)
 
 > Arquivo de passagem entre IAs e sessões. Leia antes de mexer no projeto e atualize ao terminar.
-> Última atualização: 23/12/2026 (11h55) — Claude
+> Última atualização: 24/12/2026 — Claude
 
 ## O que é
 Site institucional da Logica Code (logicacode.com.br): sites, sistemas e automação residencial. Página estática com formulário de contato.
@@ -19,7 +19,7 @@ Site institucional da Logica Code (logicacode.com.br): sites, sistemas e automa�
 - `index.html` — página principal (imagens embutidas em base64).
 - `404.html` — página de "não encontrada".
 - `fliperama-de-ideias.html`, `software-saas.html`, `automacao-social.html` — demos de portfólio.
-- `assets/` — logo, imagem de compartilhamento, prévias, `contato-v2.js` (envio do formulário) e `contato-demonstracoes.css`.
+- `assets/` — logo, imagem de compartilhamento, prévias, `contato-v2.js` (envio do formulário) e `contato-demonstracoes.css`; `menu-celular.css` e `menu-celular.js` (menu do topo em telas menores que 768px, só na `index.html`).
 - `favicon.ico`, `favicon.svg`, `apple-touch-icon.png`, `robots.txt`, `sitemap.xml`.
 - `_redirects` — regras da Cloudflare: `/logo.png` → `/assets/logica-code-logo.png`; `/portfolio` e `/portfolio.html` → `/`.
 
@@ -37,6 +37,7 @@ Tudo fora de `site/` (README, LICENSE, ESTADO.md, AGENTS.md, CNAME, .nojekyll) n
 5. O botão "Demo de automação" abre `automacao-social` (modelo de automação para redes sociais), não automação residencial.
 
 ## Histórico de mudanças
+- 24/12/2026 — Menu no celular na página principal: botão ao lado de "Contato" abre Soluções, Produtos, Serviços, Segmentos, Contato e "Comece seu projeto". Computador sem alteração.
 - 23/12/2026 — Publicação automática ativa: projeto `logica-code-site` criado e conectado ao GitHub (app Cloudflare com acesso só ao `meu-site`); domínios movidos do `logica-code-previa` às ~11h45 (≈1 min de erro 522 na troca). Título e descrição novos no ar.
 - 23/12/2026 — Incidente 2: novo envio do mesmo zip (deployment `31abb5c4`) às ~11h24 repetiu o problema (404 na raiz). Rollback para `659b4795` feito às 11h29. O zip `logicacode-site.zip` NÃO deve ser usado para publicar.
 - 23/12/2026 — Arquivos do site movidos para a pasta `site/` (preparação para publicação automática pelo Cloudflare Pages).
@@ -45,6 +46,7 @@ Tudo fora de `site/` (README, LICENSE, ESTADO.md, AGENTS.md, CNAME, .nojekyll) n
 - 23/12/2026 — Repositório passou a espelhar o site em produção; arquivos antigos (assets/index-*, fonts/, fundo.mp4, portfolio.html, reference/) removidos da `main`.
 
 ## Decisões recentes
+- 24/12/2026: as demos ficam como estão, sem aviso de conteúdo fictício (Jean: são demos de demonstração).
 - 23/12/2026: aplicar só título e descrição; propostas de 22/12 (trocar foto do hero, ilustrações de casa inteligente, card "Casa inteligente", animações mais rápidas, ajuste do hero no celular) foram recusadas.
 - 22/12/2026: automação industrial sai do escopo de serviços; foco em automação residencial.
 - 22/12/2026: manter Formspree no formulário (site estático não precisa de Supabase).

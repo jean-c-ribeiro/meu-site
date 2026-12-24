@@ -1,0 +1,33 @@
+/* Menu da página principal em telas menores que 768px, onde os links do topo ficam ocultos. */
+.lc-menu-toggle, .lc-menu { display: none; }
+
+@media (max-width: 767.98px) {
+  /* O conteúdo da abertura tem o mesmo z-index do cabeçalho e cobriria o menu. */
+  .lc-header { z-index: 30; }
+  .lc-menu-toggle:not([hidden]) {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 44px; height: 44px; margin: -4px 0; border-radius: 999px;
+    color: #fff; background: #ffffff1a; border: 1px solid #ffffff26;
+  }
+  .lc-menu-toggle .lc-menu-close, .lc-menu-toggle[aria-expanded="true"] .lc-menu-open { display: none; }
+  .lc-menu-toggle[aria-expanded="true"] .lc-menu-close { display: block; }
+  .lc-menu:not([hidden]) {
+    display: block; position: absolute; top: calc(100% + 8px); left: 24px; right: 24px;
+    max-height: calc(100vh - 110px); max-height: calc(100dvh - 110px); overflow-y: auto;
+    padding: 8px; border-radius: 24px;
+    background: #0b1022f5; border: 1px solid #37446a; box-shadow: 0 22px 70px #02050fb0;
+  }
+  .lc-menu a {
+    display: flex; align-items: center; min-height: 48px; padding: 0 16px; border-radius: 16px;
+    color: #f1f5f9; font-size: 1rem; font-weight: 500;
+  }
+  .lc-menu a:hover { background: #ffffff14; }
+  .lc-menu a.lc-menu-cta { justify-content: center; margin-top: 8px; background: #fff; color: #171717; }
+  .lc-menu a:focus-visible, .lc-menu-toggle:focus-visible { outline: 2px solid #a0b7ff; outline-offset: 2px; }
+  .lc-menu a:focus-visible { outline-offset: -3px; }
+}
+
+/* Em telas muito estreitas o botão "Contato" sai do topo e fica só dentro do menu. */
+@media (max-width: 359.98px) {
+  .lc-header .lc-header-contact { display: none; }
+}
